@@ -425,6 +425,10 @@
   details.faq[open] summary .pm{transform:rotate(45deg)}
   details.faq p{color:var(--ash); margin:14px 0 0; max-width:70ch; font-size:.94rem}
 
+  /* ---------- inline link ---------- */
+  a.lnk{text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; text-decoration-color:rgba(180,195,172,.5)}
+  a.lnk:hover{color:var(--celadon)}
+
   /* ---------- footer ---------- */
   footer{border-top:1px solid var(--line); padding:clamp(40px,6vw,64px) 0 28px; background:var(--ink-2)}
   .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:32px; margin-bottom:44px}
@@ -967,7 +971,7 @@
         </details>
         <details class="faq">
           <summary>Can you make one for me? <span class="pm">+</span></summary>
-          <p>A one-of-one is built once, for one person. If a piece isn't your size, it isn't yours. Commission work is a separate conversation — email the studio rather than waiting for a drop.</p>
+          <p>A one-of-one is built once, for one person. If a piece isn't your size, it isn't yours. Commission work is a separate conversation — <a class="lnk" href="mailto:studio@lunarystudio.co">email the studio</a> rather than waiting for a drop.</p>
         </details>
         <details class="faq">
           <summary>Will sold pieces come back? <span class="pm">+</span></summary>
@@ -1188,7 +1192,7 @@
         <a href="https://shop.lunarystudio.co/" target="_blank" rel="noopener">Shop</a>
         <a href="#">Instagram</a>
         <a href="#">TikTok</a>
-        <a href="#">Email the studio</a>
+        <a href="mailto:studio@lunarystudio.co">Email the studio</a>
       </div>
     </div>
     <div class="foot-bottom mono">
